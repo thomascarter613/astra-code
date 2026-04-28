@@ -1,0 +1,11 @@
+__pycache__/
+archive/
+.astra-whip/
+.astra-codex/
+.astra-agents/
+# Astra Code local artifacts
+.astra/settings.local.json
+.astra/sessions/
+.astra/settings.local.json
+.astra/sessions/
+status-help.txt
